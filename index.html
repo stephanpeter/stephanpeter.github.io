@@ -4,10 +4,10 @@
 
 /* Scientific hierarchy: scoped styles inherit the site's theme colours. */
 .research-hierarchy{--hierarchy-accent:var(--accent,#bf7725);max-width:760px;margin:0 auto 32px;color:var(--ink);font-size:1rem;line-height:1.45;text-align:center;break-inside:avoid}
-.research-hierarchy__node{min-width:0;padding:16px 18px;border:1px solid var(--line);border-radius:6px;background:rgba(191,119,37,.10);background:color-mix(in srgb,var(--hierarchy-accent) 10%,transparent);overflow-wrap:anywhere}
+.research-hierarchy__node{min-width:0;padding:16px 18px;border:1px solid var(--hierarchy-accent);border-radius:6px;background:rgba(191,119,37,.10);background:color-mix(in srgb,var(--hierarchy-accent) 10%,transparent);overflow-wrap:anywhere}
 .research-hierarchy__node strong,.research-hierarchy__node span{display:block}
 .research-hierarchy__node span{margin-top:4px;color:var(--muted);font-size:.875rem}
-.research-hierarchy__root{width:75%;margin:auto;border-top:3px solid var(--hierarchy-accent)}
+.research-hierarchy__root{width:75%;margin:auto}
 .research-hierarchy__branches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;position:relative;padding-top:32px}
 .research-hierarchy__branches::before{content:"";position:absolute;top:0;left:50%;height:16px;border-left:2px solid var(--hierarchy-accent)}
 .research-hierarchy__branch{position:relative}
@@ -15,7 +15,7 @@
 .research-hierarchy__branch:first-child::before{left:50%;border-left:2px solid var(--hierarchy-accent)}
 .research-hierarchy__branch:last-child::before{right:50%;border-right:2px solid var(--hierarchy-accent)}
 .research-hierarchy__branch::after{content:"";position:absolute;top:100%;left:50%;height:24px;border-left:2px solid var(--hierarchy-accent)}
-.research-hierarchy__methods{position:relative;margin-top:24px;border-top:3px solid var(--hierarchy-accent)}
+.research-hierarchy__methods{position:relative;margin-top:24px}
 @media(max-width:480px){.research-hierarchy__root{width:100%}.research-hierarchy__branches{gap:12px}.research-hierarchy__node{padding:12px 8px}.research-hierarchy__branch{font-size:.875rem}.research-hierarchy__branch::before{width:calc(50% + 7px)}}
 
 /* Funding network: isolated addition; existing research hierarchy is untouched. */
